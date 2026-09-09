@@ -2,7 +2,7 @@ import random
 
 #setup and variable creation
 print("welcome to my quickly built slot machine! \n $5 per run...")
-icons = ["🍕", "🥩", "🍣", "🚑", "❤️", "🕌", "🗼", "🔥"]
+icons = ["🍕", "🥩", "🍣", "🚑", "❤️", "🕌", "🗼", "🔥", "👾", "👻", "💩", "👺"]
 slots = []
 runs = int(input("How much money would you like to put in: $"))
 ogruns = runs
@@ -13,7 +13,7 @@ check = True
 #main logic
 while runs > 0:
     #choosing random ten slots
-    for i in range(5):
+    for i in range(10):
         a = random.choice(icons)
         slots.append(a)
     #printing slots
